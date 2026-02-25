@@ -11,10 +11,10 @@
   "dependencies": {
     "@trigger.dev/sdk": "^4.0.8",
     "@repo/db": "workspace:*",
-    "drizzle-orm": "^0.39.3"
+    "drizzle-orm": "^0.45.1"
   },
   "devDependencies": {
-    "@types/node": "^22.13.10",
+    "@types/node": "^25.3.0",
     "typescript": "^5.7.3"
   }
 }
